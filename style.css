@@ -1,0 +1,102 @@
+body {
+  background-color: #ffcdcd;
+  margin: 0;
+  padding: 0;
+}
+.header__nav {
+  position: fixed;
+  width: 10%;
+}
+.div__container {
+  display: flex;
+  flex-direction: column;
+}
+.header__text {
+  font-family: "Istok Web";
+  font-size: 20px;
+  font-weight: bold;
+  color: #2a1012;
+  padding-block: 60%;
+}
+.bg__img {
+  margin: 5%;
+}
+.main {
+  margin: 106px 110px;
+}
+.img__first {
+  display: flex;
+  gap: 325px;
+}
+.img__second {
+  margin-top: 100px;
+  display: flex;
+  gap: 325px;
+}
+.button__img {
+  position: relative;
+  display: flex;
+  gap: 350px;
+}
+.button {
+  position: absolute;
+  top: 90%;
+  left: 3%;
+}
+.button__style {
+  border: solid #a03c44;
+  padding: 2px 40px;
+  border-radius: 50% 50% 0 0;
+  background: none;
+}
+.text__button {
+  font-family: "Istok Web";
+  font-size: 10px;
+  font-weight: bold;
+  color: #2a1012;
+}
+a {
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+  opacity: 50%;
+}
+@media screen and (max-width: 500px) {
+  .header__text {
+    font-size: 7px;
+  }
+  .bg__img {
+    max-width: 90%;
+  }
+  .main {
+    margin-inline: 5%;
+    margin-block: 0;
+  }
+  .img {
+    max-width: 100%;
+  }
+  .img__first {
+    display: flex;
+    gap: 30%;
+  }
+  .img__second {
+    margin-top: 5%;
+    display: flex;
+    gap: 30%;
+  }
+  .button {
+    position: absolute;
+    top: 87%;
+    left: 3%;
+  }
+  .button__style {
+    border: 1px solid #a03c44;
+    padding: 0 15px;
+    border-radius: 50% 50% 0 0;
+    background: none;
+  }
+  .text__button {
+    font-size: 5px;
+  }
+}

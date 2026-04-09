@@ -70,20 +70,20 @@ a:hover {
     max-width: 90%;
   }
   .main {
-    margin-inline: 5%;
+    margin-inline: 25%;
     margin-block: 0;
   }
   .img {
     max-width: 100%;
   }
-  .img__first {
+  .img__first,
+  .img__second {
     display: flex;
-    gap: 30%;
+    flex-wrap: wrap;
+    gap: 15px;
   }
   .img__second {
-    margin-top: 5%;
-    display: flex;
-    gap: 30%;
+    margin-top: 15px;
   }
   .button {
     position: absolute;
